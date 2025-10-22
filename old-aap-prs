@@ -1,0 +1,2 @@
+curl -s https://api.github.com/repos/RedHatInsights/red-hat-ansible-automation-platform-documentation/pulls\?is:unmerged | grep -h "^.....number\|^.......login\|^.....title" | sed -e 's/^ *//g; s/"//g; s/^number/---\
+PR    /g; s/^title/Title /g; s/^login/ID    /g; s/,$//g' && echo "---\nTo fetch a PR:\ngit fetch upstream pull/PR/head:local-name\nLink to repo:\nhttps://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation"

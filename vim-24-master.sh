@@ -1,0 +1,27 @@
+#!/bin/sh
+vim ./aap-operations-guide/master.adoc
+vim ./eda/eda-user-guide/master.adoc
+vim ./eda/eda-getting-started-guide/master.adoc
+vim ./upgrade/master.adoc
+vim ./aap-operator-installation/master.adoc
+vim ./aap-installation-guide/master.adoc
+vim ./aap-planning-guide/master.adoc
+vim ./automation-mesh/master.adoc
+vim ./ocp_performance_guide/master.adoc
+vim ./security-guide/master.adoc
+vim ./release-notes/master.adoc
+vim ./controller/controller-user-guide/master.adoc
+vim ./controller/controller-getting-started/master.adoc
+vim ./aap-operator-backup/master.adoc
+vim ./central-auth/master.adoc
+vim ./aap-containerized-install/master.adoc
+vim ./navigator-guide/master.adoc
+vim ./dev-guide/master.adoc
+vim ./aap-hardening/master.adoc
+vim ./builder/master.adoc
+vim ./hub/managing-content/master.adoc
+vim ./hub/getting-started/master.adoc
+vim ./analytics/job-explorer/master.adoc
+vim ./analytics/automation-savings/master.adoc
+vim ./analytics/automation-savings-planner/master.adoc
+vim ./analytics/reports/master.adoc
